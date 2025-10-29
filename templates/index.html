@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lung Cancer Prediction</title>
+  
+</head>
+<body>
+  <h1>Predict if the patient has Lung Cancer</h1>
+
+  <form action="/predict" method="POST">
+
+  <label>Gender:</label><br>
+  <select name="GENDER" required>
+    <option value="1">Male</option>
+    <option value="0">Female</option>
+     </select><br><br>
+
+
+
+    <label>Enter Age:</label><br>
+    <input type="number" name="AGE" placeholder="Enter Age" required><br><br>
+
+    
+
+    <label>Smoking:</label><br>
+    <select name="SMOKING" required>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select><br><br>
+
+    <label>Yellow Fingers:</label><br>
+    <select name="YELLOW_FINGERS" required>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select><br><br>
+
+    <label>Anxiety:</label><br>
+    <select name="ANXIETY" required>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select><br><br>
+
+    <label>Peer Pressure:</label><br>
+    <select name="PEER_PRESSURE" required>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select><br><br>
+
+    <label>Chronic Disease:</label><br>
+    <select name="CHRONIC DISEASE" required>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select><br><br>
+
+    <label>Fatigue:</label><br>
+    <select name="FATIGUE " required>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select><br><br>
+
+    <label>Allergy:</label><br>
+    <select name="ALLERGY " required>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select><br><br>
+
+    <label>Wheezing:</label><br>
+    <select name="WHEEZING" required>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select><br><br>
+
+    <label>Alcohol Consuming:</label><br>
+    <select name="ALCOHOL CONSUMING" required>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select><br><br>
+
+    <label>Coughing:</label><br>
+    <select name="COUGHING" required>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select><br><br>
+
+    <label>Shortness of Breath:</label><br>
+    <select name="SHORTNESS OF BREATH" required>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select><br><br>
+
+    <label>Swallowing Difficulty:</label><br>
+    <select name="SWALLOWING DIFFICULTY" required>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select><br><br>
+
+    <label>Chest Pain:</label><br>
+    <select name="CHEST PAIN" required>
+      <option value="1">Yes</option>
+      <option value="0">No</option>
+    </select><br><br>
+
+    <button type="submit">Predict Cancer</button>
+  </form>
+
+  {% if prediction %}
+    <h3 style="color:green;">Prediction: {{ prediction }}</h3>
+  {% endif %}
+</body>
+</html>
